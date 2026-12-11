@@ -14,10 +14,13 @@ export default function App() {
     <Tela>
       <View>
         <Text>Gota</Text>
-        <Text>Olá! Troque esta frase pela sua saudação.</Text>
+        <Text>Saaaaaaaalve seres humanos aqui quem fale e o Edukof.</Text>
       </View>
 
-      {/* Etapa 1 (E29), sua vez: a meta do dia */}
+       <View>
+        <Text>Meta do Dia</Text>
+        <Text>2000ml</Text>
+      </View>
 
       {/* Etapa 2 (E30): os três copos, dentro da Linha */}
 
